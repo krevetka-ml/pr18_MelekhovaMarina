@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="crime_solved_true">Crime solved!</string>
+    <string name="crime_solved_false">Crime not solved</string>
+    <string name="choose_suspect">Choose Suspect</string>
+    <string name="send_report">Send Crime Report</string>
+    <string name="camera_clicked">Camera button clicked</string>
+</resources>

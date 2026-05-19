@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_title_hint">Введите заголовок преступления</string>
+    <string name="crime_title_label">Заголовок</string>
+    <string name="crime_details_label">Детали</string>
+    <string name="crime_solved_label">Решено</string>
+    <string name="crime_solved_true">Преступление раскрыто!</string>
+    <string name="crime_solved_false">Преступление не раскрыто</string>
+    <string name="choose_suspect">Выбрать подозреваемого</string>
+    <string name="send_report">Отправить отчёт</string>
+    <string name="camera_clicked">Кнопка камеры нажата</string>
+</resources>
